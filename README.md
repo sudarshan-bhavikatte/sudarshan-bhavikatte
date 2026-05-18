@@ -34,7 +34,3 @@ Hi, There.
 [![YOLO](https://img.shields.io/badge/YOLO-e3b341?style=flat-square&logo=github&logoColor=white)](https://github.com/sudarshan-bhavikatte?tab=achievements)
 
 ---
-
-**Stats**
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=sudarshan-bhavikatte&theme=default&hide_border=true)](https://git.io/streak-stats)
